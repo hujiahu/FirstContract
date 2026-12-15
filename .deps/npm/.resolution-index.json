@@ -1,0 +1,13 @@
+{
+  "1.sol": {
+    "__sources__": {}
+  },
+  "Counter.sol": {
+    "__sources__": {
+      "Counter.sol": {
+        "content": "// SPDX-License-Identifier: MIT\r\npragma solidity ^0.8.9;\r\n\r\ncontract Counter {\r\n\r\n    uint public counter;\r\n\r\n    constructor(){\r\n        counter = 0;\r\n    }\r\n\r\n    function count() public {\r\n        counter = counter + 1;\r\n    }\r\n\r\n    function add(uint param) public {\r\n        counter = counter + param;\r\n    }\r\n}",
+        "file": "Counter.sol"
+      }
+    }
+  }
+}
