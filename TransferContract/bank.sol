@@ -144,7 +144,7 @@ contract BigBank is Bank {
     constructor() Bank() {}
 
     /// @notice 重写父类存款：不走 super，由本合约的 modifier 完全接管条件
-    function deposit() public payable override onlyOwnerDeposit enoughDeposit {
+    function deposit() public payable virtual override enoughDeposit onlyOwnerDeposit  {
         balanceOf[msg.sender] += msg.value;
         emit Deposited(msg.sender, msg.value);
     }

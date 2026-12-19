@@ -5,7 +5,7 @@ import "./bank.sol";
 /// @notice 作为 BigBank 的 Owner，通过投票共同决定资金支出
 /// @dev 调用链：EOA -> Admin -> BigBank；BigBank -> Admin -> 收款人
 contract Admin {
-    /// @notice 目标 BigBank 接口实例，不可变
+    /// @notice 目标 BigBank 接口实例，不可变f
     IBank public immutable bigBank;
 
     /// @notice 提款提案结构
